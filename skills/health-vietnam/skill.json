@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "name": "health-vietnam",
+  "emoji": "🩺",
+  "description": "Clinical, nutrition, lab-interpretation, and Asia-Pacific health workflows backed by 5 upstream CC-BY-4.0 SKILL.md playbooks and a zero-auth Streamable HTTP MCP server (12 read-only tools).",
+  "category": "health-wellness",
+  "author": "healthvietnam"
+}
